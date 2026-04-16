@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/04/15 18:14:54.000.280,=C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/04/15 18:22:41.000.525,C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Unit1.dfm=D:\PROJETOS\MicroData\DELPHI\Desafio_01\pas\microdata.desafio01.principal.view.dfm</Transaction>
+    <Transaction>2026/04/15 18:22:41.000.525,C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Unit1.pas=D:\PROJETOS\MicroData\DELPHI\Desafio_01\pas\microdata.desafio01.principal.view.pas</Transaction>
+    <Transaction>2026/04/15 18:23:14.000.974,C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Project1.dproj=D:\PROJETOS\MicroData\DELPHI\Desafio_01\dpr\Desafio01.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

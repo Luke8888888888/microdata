@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/04/15 18:14:54.000.280,=C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/04/15 18:22:41.000.525,D:\PROJETOS\MicroData\DELPHI\Desafio_01\pas\microdata.desafio01.principal.view.pas=C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/04/15 18:22:41.000.525,D:\PROJETOS\MicroData\DELPHI\Desafio_01\pas\microdata.desafio01.principal.view.dfm=C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/04/15 18:23:14.000.974,D:\PROJETOS\MicroData\DELPHI\Desafio_01\dpr\Desafio01.dproj=C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/04/15 19:49:22.256,D:\PROJETOS\MicroData\DELPHI\Desafio_04\dpr\Desafio04.dproj=D:\PROJETOS\MicroData\DELPHI\Desafio_04\dpr\Desafio01.dproj</Transaction>
+    <Transaction>2026/04/15 19:49:33.628,D:\PROJETOS\MicroData\DELPHI\Desafio_04\pas\microdata.desafio04.principal.view.pas=D:\PROJETOS\MicroData\DELPHI\Desafio_04\pas\microdata.desafio01.principal.view.pas</Transaction>
+    <Transaction>2026/04/15 19:49:33.628,D:\PROJETOS\MicroData\DELPHI\Desafio_04\pas\microdata.desafio04.principal.view.dfm=D:\PROJETOS\MicroData\DELPHI\Desafio_04\pas\microdata.desafio01.principal.view.dfm</Transaction>
+    <Transaction>2026/04/15 19:56:57.303,D:\PROJETOS\MicroData\DELPHI\Desafio_04\pas\View\microdata.desafio04.principal.view.dfm=D:\PROJETOS\MicroData\DELPHI\Desafio_04\pas\microdata.desafio04.principal.view.dfm</Transaction>
+    <Transaction>2026/04/15 19:56:57.303,D:\PROJETOS\MicroData\DELPHI\Desafio_04\pas\View\microdata.desafio04.principal.view.pas=D:\PROJETOS\MicroData\DELPHI\Desafio_04\pas\microdata.desafio04.principal.view.pas</Transaction>
+    <Transaction>2026/04/15 19:57:42.889,=D:\PROJETOS\MicroData\DELPHI\Desafio_04\dpr\Unit1.pas</Transaction>
+    <Transaction>2026/04/15 19:57:57.535,D:\PROJETOS\MicroData\DELPHI\Desafio_04\pas\Model\microdata.desafio04.pessoa.model.pas=D:\PROJETOS\MicroData\DELPHI\Desafio_04\dpr\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

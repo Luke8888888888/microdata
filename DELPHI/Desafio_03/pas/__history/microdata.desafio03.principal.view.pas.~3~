@@ -1,0 +1,39 @@
+unit microdata.desafio03.principal.view;
+
+interface
+
+uses
+  Winapi.Windows,
+  Winapi.Messages,
+  System.SysUtils,
+  System.Variants,
+  System.Classes,
+  Vcl.Graphics,
+  Vcl.Controls,
+  Vcl.Forms,
+  Vcl.Dialogs,
+  Vcl.StdCtrls,
+  Vcl.ExtCtrls;
+
+type
+  TFrmDesafio03 = class(TForm)
+    Timer1: TTimer;
+    lblContagem: TLabel;
+    btnIniciar: TButton;
+  private
+    FSegundos: Integer;
+  public
+    { Public declarations }
+  end;
+
+var
+  FrmDesafio03: TFrmDesafio03;
+
+
+implementation
+
+{$R *.dfm}
+
+{ TForm1 }
+
+end.

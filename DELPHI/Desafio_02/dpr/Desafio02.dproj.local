@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/04/15 18:14:54.000.280,=C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/04/15 18:22:41.000.525,D:\PROJETOS\MicroData\DELPHI\Desafio_01\pas\microdata.desafio01.principal.view.pas=C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/04/15 18:22:41.000.525,D:\PROJETOS\MicroData\DELPHI\Desafio_01\pas\microdata.desafio01.principal.view.dfm=C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/04/15 18:23:14.000.974,D:\PROJETOS\MicroData\DELPHI\Desafio_01\dpr\Desafio01.dproj=C:\Users\Ju\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/04/15 18:54:43.000.337,D:\PROJETOS\MicroData\DELPHI\Desafio_02\dpr\Desafio01.dproj=D:\PROJETOS\MicroData\DELPHI\Desafio_02\dpr\Desafio02.dproj</Transaction>
+    <Transaction>2026/04/15 18:56:10.542,D:\PROJETOS\MicroData\DELPHI\Desafio_02\pas\microdata.desafio02.principal.view.pas=D:\PROJETOS\MicroData\DELPHI\Desafio_02\pas\microdata.desafio01.principal.view.pas</Transaction>
+    <Transaction>2026/04/15 18:56:10.542,D:\PROJETOS\MicroData\DELPHI\Desafio_02\pas\microdata.desafio02.principal.view.dfm=D:\PROJETOS\MicroData\DELPHI\Desafio_02\pas\microdata.desafio01.principal.view.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
